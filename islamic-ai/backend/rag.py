@@ -1,6 +1,4 @@
-"""
-RAG pipeline: (1) sawal ki embedding -> (2) ChromaDB se milte-julte sources -> (3) Ollama se jawab -> (4) explanation
-"""
+
 import time
 
 import chromadb
