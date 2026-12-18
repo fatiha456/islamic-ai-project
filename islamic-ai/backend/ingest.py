@@ -1,8 +1,4 @@
 """
-STEP 2: Data ko vector database (ChromaDB) mein daalna.
-
-Har chunk ko embedding (numbers ki list) mein badla jata hai aur `db/` folder
-mein save hota hai. Ye kaam sirf EK DAFA karna hai.
 
 Misaalein:
     python ingest.py                          # quran + bukhari + muslim + tafsir (default)
