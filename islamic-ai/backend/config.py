@@ -1,4 +1,4 @@
-"""Saari settings ek jagah. Inhein badalna ho to `.env` file mein likhein."""
+
 import os
 from pathlib import Path
 from dotenv import load_dotenv
@@ -13,7 +13,7 @@ NUM_CTX = int(os.getenv("NUM_CTX", "8192"))          # model kitna text ek saath
 TEMPERATURE = float(os.getenv("TEMPERATURE", "0.2"))  # kam = kam "creative", zyada sacha
 
 # --- Embeddings + Vector DB ---
-EMBED_MODEL = os.getenv("EMBED_MODEL", "intfloat/multilingual-e5-base")
+EMBED_MODEL = os.getenv("EMBED_MODEL", "bge-m3")
 CHROMA_DIR = str(BASE / "db")
 COLLECTION = "islamic_texts"
 DATA_FILE = BASE / "data" / "islamic_data.jsonl"
