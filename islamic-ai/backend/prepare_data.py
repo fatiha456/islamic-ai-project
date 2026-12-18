@@ -6,7 +6,7 @@ records chhor deta hai, lambe texts ko chhote "chunks" mein todta hai, aur
 sab kuch ek file `data/islamic_data.jsonl` mein likh deta hai.
 
 Chalane ka tareeqa (backend folder mein):
-    python prepare_data.py
+   
 
 Kaun si files use hoti hain:
     quran.jsonl            -> Quran ka Urdu tarjuma (Fateh Muhammad Jalandhry)
